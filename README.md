@@ -13,6 +13,7 @@
 | 卡片 | 日期 | 星期 | 问题 | 数量 |
 |------|-----------|------|-----------|------|
 | #01 | 2026-12-15 | 周二 | Q1 — Q4 | 4 |
+| #02 | 2026-12-16 | 周三 | Q5（新模型结构 × 统一适配层） | 1 |
 
 ## 全景
 
@@ -22,6 +23,7 @@
 | Q2 | 多级抽象下的 Kernel 自主生成 | 纵向 · Agent 自主生成 |
 | Q3 | 模型、Kernel、编译器联合优化 | 立体 · 全局协同最优 |
 | Q4 | RSI 改进的可验证性 | 元层 · 自我改进可证 |
+| Q5 | 统一适配层对异构计算模式的覆盖 | 结构侧 · 超越标准 Transformer |
 
 ---
 
@@ -88,6 +90,33 @@
 
 </div>
 
+<div style="border:1px solid #d0d7de; border-left:5px solid #0969da; border-radius:12px; background:#f6f8fa; padding:18px 20px 20px; margin:22px 0;">
+
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:0 0 12px;">
+  <span style="display:inline-block; background:#0969da; color:#ffffff; font-weight:700; font-size:14px; padding:4px 14px; border-radius:20px;">2026-12-16 · 周三</span>
+  <span style="color:#57606a; font-size:13px;">卡片 #02 · 1 个问题</span>
+</div>
+
+<div style="border:1px solid #d0d7de; border-radius:10px; background:#ffffff; padding:16px 18px; margin:12px 0;">
+  <div style="display:flex; gap:12px; flex-wrap:wrap;">
+    <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q5</span>
+    <div style="flex:1; min-width:260px;">
+      <div style="font-weight:700; font-size:16px; color:#1f2328;">统一适配层如何承接新模型结构的异构计算模式</div>
+      <div style="margin-top:8px; color:#57606a; font-size:13.5px; line-height:1.7;">vLLM v0.35.0 于 12 月 8 日发布，新增或增强了 Kimi K3.1 Pro、腾讯 HY4、Inkling 2、Nemotron Shortcut、Nemotron Diffusion 等模型支持，同时扩展了推测解码和异构 GPU 适配。</div>
+      <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">这说明统一模型适配层不能只围绕标准 Transformer 构建，还需要支持：</div>
+      <table style="border-collapse:collapse; width:100%; margin:8px 0 4px; font-size:13.5px;">
+        <thead><tr><th style="border:1px solid #d8dee4; background:#f6f8fa; padding:6px 10px; text-align:left; color:#1f2328; font-weight:700;">模型结构类型</th><th style="border:1px solid #d8dee4; background:#f6f8fa; padding:6px 10px; text-align:left; color:#1f2328; font-weight:700;">对底层计算的要求</th></tr></thead>
+        <tbody><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">稀疏 Attention</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">动态索引与不规则访存</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">线性 Attention</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">递归状态更新</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">混合 Attention</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">多种状态和缓存机制</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">MoE</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">动态路由、Grouped GEMM、通信</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">Diffusion LLM</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">多轮并行去噪计算</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">MTP 与推测解码</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">多 Token 预测和验证</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">多模态模型</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">多类型计算图与动态 Shape</td></tr></tbody>
+      </table>
+      <div style="margin-top:10px;">
+        <span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">异构计算模式</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">统一模型适配层</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">超越标准 Transformer</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
 ---
 
 ## 维护约定（不断追加）
@@ -127,5 +156,5 @@
 
 ## 状态
 
-- 最近追加：2026-12-15（卡片 #01 · 4 个问题）
-- 累计问题：Q1 — Q4（共 4 问）
+- 最近追加：2026-12-16（卡片 #02 · 1 个问题）
+- 累计问题：Q1 — Q5（共 5 问）
