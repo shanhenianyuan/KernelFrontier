@@ -13,7 +13,7 @@
 | 卡片 | 日期 | 星期 | 问题 | 数量 |
 |------|-----------|------|-----------|------|
 | #01 | 2026-12-15 | 周二 | Q1 — Q4 | 4 |
-| #02 | 2026-12-16 | 周三 | Q5（新模型结构 × 统一适配层） | 1 |
+| #02 | 2026-12-16 | 周三 | Q5 — Q10（新结构适配 + 5 项前沿研究方向） | 6 |
 
 ## 全景
 
@@ -24,6 +24,11 @@
 | Q3 | 模型、Kernel、编译器联合优化 | 立体 · 全局协同最优 |
 | Q4 | RSI 改进的可验证性 | 元层 · 自我改进可证 |
 | Q5 | 统一适配层对异构计算模式的覆盖 | 结构侧 · 超越标准 Transformer |
+| Q6 | FuseFlow：通用 Mega Kernel 计算通信融合 | 融合侧 · 计算通信一体化 |
+| Q7 | KVCC：KV Cache 优化编译 | 编译侧 · 缓存优化自动化 |
+| Q8 | BraidKV：带宽需求感知的 KV Cache 放置 | 存储侧 · 带宽×放置联合优化 |
+| Q9 | Dual-Column Tensor Parallelism（MoE） | 并行侧 · 通信带宽感知 TP |
+| Q10 | Unison：SLO 驱动的带宽调度 | 调度侧 · 延迟×带宽直连 |
 
 ---
 
@@ -94,7 +99,7 @@
 
 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:0 0 12px;">
   <span style="display:inline-block; background:#0969da; color:#ffffff; font-weight:700; font-size:14px; padding:4px 14px; border-radius:20px;">2026-12-16 · 周三</span>
-  <span style="color:#57606a; font-size:13px;">卡片 #02 · 1 个问题</span>
+  <span style="color:#57606a; font-size:13px;">卡片 #02 · 6 个问题</span>
 </div>
 
 <div style="border:1px solid #d0d7de; border-radius:10px; background:#ffffff; padding:16px 18px; margin:12px 0;">
@@ -110,6 +115,100 @@
       </table>
       <div style="margin-top:10px;">
         <span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">异构计算模式</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">统一模型适配层</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">超越标准 Transformer</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="border:1px solid #d0d7de; border-radius:10px; background:#ffffff; padding:16px 18px; margin:12px 0;">
+  <div style="display:flex; gap:12px; flex-wrap:wrap;">
+    <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q6</span>
+    <div style="flex:1; min-width:260px;">
+      <div style="font-weight:700; font-size:16px; color:#1f2328;">FuseFlow：通用 Mega Kernel 计算通信融合</div>
+      <div style="color:#57606a; font-size:12.5px; margin-top:2px;">FuseFlow: Mega Kernel system for General and Efficient Computation and Communication Overlapping</div>
+      <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">核心研究方向是将计算和通信纳入更统一的 Mega Kernel 执行机制。</div>
+      <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">对于国产 GPU，尤其值得研究：</div>
+          <div style="display:flex; gap:10px; align-items:baseline; margin:7px 0;">
+            <span style="flex:0 0 auto; width:22px; height:22px; line-height:22px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:12px;">1</span>
+            <span style="color:#24292f; font-size:14px; line-height:1.7;">MoE 路由、数据分发与专家计算的融合；</span>
+          </div>
+          <div style="display:flex; gap:10px; align-items:baseline; margin:7px 0;">
+            <span style="flex:0 0 auto; width:22px; height:22px; line-height:22px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:12px;">2</span>
+            <span style="color:#24292f; font-size:14px; line-height:1.7;">跨 GPU 通信与片上计算的流水；</span>
+          </div>
+          <div style="display:flex; gap:10px; align-items:baseline; margin:7px 0;">
+            <span style="flex:0 0 auto; width:22px; height:22px; line-height:22px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:12px;">3</span>
+            <span style="color:#24292f; font-size:14px; line-height:1.7;">Kernel 内部通信原语；</span>
+          </div>
+          <div style="display:flex; gap:10px; align-items:baseline; margin:7px 0;">
+            <span style="flex:0 0 auto; width:22px; height:22px; line-height:22px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:12px;">4</span>
+            <span style="color:#24292f; font-size:14px; line-height:1.7;">通信与计算资源竞争；</span>
+          </div>
+          <div style="display:flex; gap:10px; align-items:baseline; margin:7px 0;">
+            <span style="flex:0 0 auto; width:22px; height:22px; line-height:22px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:12px;">5</span>
+            <span style="color:#24292f; font-size:14px; line-height:1.7;">硬件拓扑感知的融合策略。</span>
+          </div>
+      <div style="margin-top:10px;">
+        <span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">计算通信融合</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">Mega Kernel</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">国产 GPU</span>
+      </div>
+    </div>
+  </div>
+</div>
+<div style="margin-top:8px; color:#57606a; font-size:13.5px; line-height:1.7;">建议将 FuseFlow 与摩尔线程 MCCL 设备端通信、昇腾 UDMA 及 DeepEP 相关实现进行对比研究。</div>
+
+<div style="border:1px solid #d0d7de; border-radius:10px; background:#ffffff; padding:16px 18px; margin:12px 0;">
+  <div style="display:flex; gap:12px; flex-wrap:wrap;">
+    <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q7</span>
+    <div style="flex:1; min-width:260px;">
+      <div style="font-weight:700; font-size:16px; color:#1f2328;">KVCC：KV Cache 优化编译</div>
+      <div style="color:#57606a; font-size:12.5px; margin-top:2px;">KVCC: Compiling KV Cache Optimizations into Production Inference Engines</div>
+      <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">这项研究的标题揭示了一个非常有价值的方向：将 KV Cache 优化从手工修改推理引擎，转变为编译驱动的优化过程。</div>
+      <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">对于推理 RSI 而言，潜在价值在于 Agent 不必为每一种缓存策略重新修改整个推理引擎，而可以生成受约束的优化表达，再通过编译器转化为具体执行逻辑。</div>
+      <div style="margin-top:10px;">
+        <span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">编译驱动</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">KV Cache 优化</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">推理 RSI</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="border:1px solid #d0d7de; border-radius:10px; background:#ffffff; padding:16px 18px; margin:12px 0;">
+  <div style="display:flex; gap:12px; flex-wrap:wrap;">
+    <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q8</span>
+    <div style="flex:1; min-width:260px;">
+      <div style="font-weight:700; font-size:16px; color:#1f2328;">BraidKV：带宽需求感知的 KV Cache 放置</div>
+      <div style="color:#57606a; font-size:12.5px; margin-top:2px;">BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving</div>
+      <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">智能体工作负载具有长上下文、多轮调用、前缀共享和突发访问等特点。</div>
+      <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">建议重点研究 KV Cache 的访问热度、带宽需求和存储层次之间的联合优化，而不仅是缓存容量管理。</div>
+      <div style="margin-top:10px;">
+        <span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">带宽感知</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">KV Cache 放置</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">Agentic Serving</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="border:1px solid #d0d7de; border-radius:10px; background:#ffffff; padding:16px 18px; margin:12px 0;">
+  <div style="display:flex; gap:12px; flex-wrap:wrap;">
+    <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q9</span>
+    <div style="flex:1; min-width:260px;">
+      <div style="font-weight:700; font-size:16px; color:#1f2328;">Dual-Column Tensor Parallelism</div>
+      <div style="color:#57606a; font-size:12.5px; margin-top:2px;">MoE 推理的张量并行方式重新设计（Dual-Column Tensor Parallelism for MoE Inference）</div>
+      <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">值得关注 MoE 模型张量并行方式的重新设计，特别是不同 GPU 通信带宽与矩阵计算能力下的并行策略选择。</div>
+      <div style="margin-top:10px;">
+        <span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">张量并行</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">MoE 推理</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">通信带宽</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="border:1px solid #d0d7de; border-radius:10px; background:#ffffff; padding:16px 18px; margin:12px 0;">
+  <div style="display:flex; gap:12px; flex-wrap:wrap;">
+    <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q10</span>
+    <div style="flex:1; min-width:260px;">
+      <div style="font-weight:700; font-size:16px; color:#1f2328;">Unison：SLO 驱动的带宽调度</div>
+      <div style="color:#57606a; font-size:12.5px; margin-top:2px;">Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving</div>
+      <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">值得结合算力调度平台研究：如何将推理请求的延迟目标与带宽资源调度建立直接联系。</div>
+      <div style="margin-top:10px;">
+        <span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">SLO 调度</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">带宽资源</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">弹性 LLM 服务</span>
       </div>
     </div>
   </div>
@@ -156,5 +255,5 @@
 
 ## 状态
 
-- 最近追加：2026-12-16（卡片 #02 · 1 个问题）
-- 累计问题：Q1 — Q5（共 5 问）
+- 最近追加：2026-12-16（卡片 #02 · 6 个问题）
+- 累计问题：Q1 — Q10（共 10 问）
