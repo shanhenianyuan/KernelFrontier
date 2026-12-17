@@ -14,6 +14,7 @@
 |------|-----------|------|-----------|------|
 | #01 | 2026-12-15 | 周二 | Q1 — Q4 | 4 |
 | #02 | 2026-12-16 | 周三 | Q5 — Q10（新结构适配 + 5 项前沿研究方向） | 6 |
+| #03 | 2026-12-17 | 周四 | Q11（RSI 实验资源调度算法） | 1 |
 
 ## 全景
 
@@ -29,6 +30,7 @@
 | Q8 | BraidKV：带宽需求感知的 KV Cache 放置 | 存储侧 · 带宽×放置联合优化 |
 | Q9 | Dual-Column Tensor Parallelism（MoE） | 并行侧 · 通信带宽感知 TP |
 | Q10 | Unison：SLO 驱动的带宽调度 | 调度侧 · 延迟×带宽直连 |
+| Q11 | RSI 实验资源调度算法（原创研究设计） | 调度侧 · 有效研发收益最大化 |
 
 ---
 
@@ -216,6 +218,70 @@
 
 </div>
 
+<div style="border:1px solid #d0d7de; border-left:5px solid #0969da; border-radius:12px; background:#f6f8fa; padding:18px 20px 20px; margin:22px 0;">
+
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:0 0 12px;">
+  <span style="display:inline-block; background:#0969da; color:#ffffff; font-weight:700; font-size:14px; padding:4px 14px; border-radius:20px;">2026-12-17 · 周四</span>
+  <span style="color:#57606a; font-size:13px;">卡片 #03 · 1 个问题</span>
+</div>
+
+<div style="border:1px solid #d0d7de; border-radius:10px; background:#ffffff; padding:16px 18px; margin:12px 0;">
+  <div style="display:flex; gap:12px; flex-wrap:wrap;">
+    <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q11</span>
+    <div style="flex:1; min-width:260px;">
+      <div style="font-weight:700; font-size:16px; color:#1f2328;">RSI 实验资源调度算法</div>
+      <div style="color:#57606a; font-size:12.5px; margin-top:2px;">建议开展的原创研究（可与现有算力管理平台产品直接结合）</div>
+<div style="margin:16px 0 6px; color:#0969da; font-weight:700; font-size:13.5px; letter-spacing:0.5px;">◆ 1. 科学问题</div>
+      <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.9;">在异构 GPU 集群中，如何联合优化 <b>Agent 探索、候选方案验证、GPU 驻留状态复用和优化知识迁移</b>，使有限算力资源产生最大的有效研发收益？</div>
+      <div style="margin-top:6px; color:#57606a; font-size:13.5px; line-height:1.7;">传统调度优化通常追求作业完成时间、吞吐或资源利用率。<br>RSI 调度则可以进一步追求：<b>单位 GPU 时间内经过验证的有效优化收益</b>。</div>
+      <div style="margin-top:8px; color:#24292f; font-size:14px; font-weight:600;">定义目标函数：</div>
+      <pre style="margin-top:6px; background:#f6f8fa; border:1px solid #d8dee4; border-radius:8px; padding:12px 14px; font-size:12.5px; line-height:1.6; color:#24292f; overflow-x:auto;">\[
+\max_{\pi}
+\frac{\sum_{i=1}^{N}w_i\Delta_i V_i}
+{\sum_{i=1}^{N}C_i^{GPU}}
+\]</pre>
+      <div style="margin-top:6px; color:#57606a; font-size:12px;">（LaTeX 源码，可在支持 MathJax 的阅读器中渲染）</div>
+      <div style="margin-top:8px;">
+          <div style="display:flex; gap:10px; align-items:baseline; margin:7px 0;">
+            <span style="flex:0 0 auto; width:22px; height:22px; line-height:22px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:12px;">1</span>
+            <span style="color:#24292f; font-size:14px; line-height:1.7;">Δ_i：第 i 项优化产生的性能收益；</span>
+          </div>
+          <div style="display:flex; gap:10px; align-items:baseline; margin:7px 0;">
+            <span style="flex:0 0 auto; width:22px; height:22px; line-height:22px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:12px;">2</span>
+            <span style="color:#24292f; font-size:14px; line-height:1.7;">V_i：是否通过独立验证；</span>
+          </div>
+          <div style="display:flex; gap:10px; align-items:baseline; margin:7px 0;">
+            <span style="flex:0 0 auto; width:22px; height:22px; line-height:22px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:12px;">3</span>
+            <span style="color:#24292f; font-size:14px; line-height:1.7;">w_i：优化收益的业务权重；</span>
+          </div>
+          <div style="display:flex; gap:10px; align-items:baseline; margin:7px 0;">
+            <span style="flex:0 0 auto; width:22px; height:22px; line-height:22px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:12px;">4</span>
+            <span style="color:#24292f; font-size:14px; line-height:1.7;">C_i^GPU：实验消耗的 GPU 时间；</span>
+          </div>
+          <div style="display:flex; gap:10px; align-items:baseline; margin:7px 0;">
+            <span style="flex:0 0 auto; width:22px; height:22px; line-height:22px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:12px;">5</span>
+            <span style="color:#24292f; font-size:14px; line-height:1.7;">π：实验调度与资源分配策略。</span>
+          </div>
+      </div>
+      <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">进一步加入模型质量、数值正确性、版本依赖、硬件兼容性和实验预算约束。</div>
+<div style="margin:16px 0 6px; color:#0969da; font-weight:700; font-size:13.5px; letter-spacing:0.5px;">◆ 2. 建议采用的优化算法</div>
+      <table style="border-collapse:collapse; width:100%; margin:8px 0 4px; font-size:13.5px;">
+        <thead><tr><th style="border:1px solid #d8dee4; background:#f6f8fa; padding:6px 10px; text-align:left; color:#1f2328; font-weight:700;">算法</th><th style="border:1px solid #d8dee4; background:#f6f8fa; padding:6px 10px; text-align:left; color:#1f2328; font-weight:700;">适用环节</th></tr></thead>
+        <tbody><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">Contextual Bandit</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">自主选择优化方向</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">Bayesian Optimization</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">Kernel 参数搜索</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">UCB</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">实验收益与探索平衡</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">DAG Scheduling</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">候选方案依赖调度</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">Bin Packing</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">GPU 实验资源分配</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">Affinity Scheduling</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">驻留模型与引擎复用</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">Pareto Optimization</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">多目标性能优化</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">Meta-Learning</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">跨 GPU 优化经验迁移</td></tr></tbody>
+      </table>
+<div style="margin:16px 0 6px; color:#0969da; font-weight:700; font-size:13.5px; letter-spacing:0.5px;">◆ 3. 实验评价指标</div>
+      <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">建议重点评价以下指标，而不是仅仅比较最终 Kernel 加速比：</div>
+      <table style="border-collapse:collapse; width:100%; margin:8px 0 4px; font-size:13.5px;">
+        <thead><tr><th style="border:1px solid #d8dee4; background:#f6f8fa; padding:6px 10px; text-align:left; color:#1f2328; font-weight:700;">指标</th><th style="border:1px solid #d8dee4; background:#f6f8fa; padding:6px 10px; text-align:left; color:#1f2328; font-weight:700;">衡量价值</th></tr></thead>
+        <tbody><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">Validated Gain/GPU-hour</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">单位 GPU 时间有效优化收益</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">Time-to-Target</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">达到目标性能所需时间</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">GPU Occupancy</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">GPU 实验资源利用</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">Warm Reuse Rate</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">驻留环境复用率</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">Duplicate Exploration Rate</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">Agent 重复探索比例</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">Cross-GPU Transfer Gain</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">跨芯片经验迁移收益</td></tr><tr><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">Improver Gain</td><td style="border:1px solid #d8dee4; padding:6px 10px; color:#24292f;">Agent 自身优化能力提升</td></tr></tbody>
+      </table>
+      <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">其中，<b>Validated Gain/GPU-hour</b> 非常适合作为 RSI 实验调度的核心研究指标。</div>
+    </div>
+  </div>
+</div>
+
+</div>
+
 ---
 
 ## 维护约定（不断追加）
@@ -255,5 +321,5 @@
 
 ## 状态
 
-- 最近追加：2026-12-16（卡片 #02 · 6 个问题）
-- 累计问题：Q1 — Q10（共 10 问）
+- 最近追加：2026-12-17（卡片 #03 · 1 个问题）
+- 累计问题：Q1 — Q11（共 11 问）
