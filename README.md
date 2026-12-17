@@ -82,7 +82,7 @@
   <div style="display:flex; gap:12px; flex-wrap:wrap;">
     <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q1</span>
     <div style="flex:1; min-width:260px;">
-      <div style="font-weight:700; font-size:16px; color:#1f2328;">异构硬件下 Kernel 优化策略的可迁移性</div>
+      <div style="display:flex; align-items:center; gap:8px; margin:2px 0 0;"><span style="display:inline-block; flex:0 0 auto; width:4px; height:18px; border-radius:2px; background:#0969da;"></span><span style="font-weight:800; font-size:17px; color:#1f2328; line-height:1.5;">异构硬件下 Kernel 优化策略的可迁移性</span></div>
       <div style="margin-top:8px; color:#24292f; font-size:14.5px; line-height:1.8;">NVIDIA 上的优化经验如何转化为昇腾、沐曦、摩尔线程上的有效优化，而非简单复制代码？</div>
       <div style="margin-top:10px;">
         <span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">异构硬件</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">性能迁移</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">昇腾 / 沐曦 / 摩尔线程</span>
@@ -95,7 +95,7 @@
   <div style="display:flex; gap:12px; flex-wrap:wrap;">
     <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q2</span>
     <div style="flex:1; min-width:260px;">
-      <div style="font-weight:700; font-size:16px; color:#1f2328;">多级抽象下的 Kernel 自主生成</div>
+      <div style="display:flex; align-items:center; gap:8px; margin:2px 0 0;"><span style="display:inline-block; flex:0 0 auto; width:4px; height:18px; border-radius:2px; background:#0969da;"></span><span style="font-weight:800; font-size:17px; color:#1f2328; line-height:1.5;">多级抽象下的 Kernel 自主生成</span></div>
       <div style="margin-top:8px; color:#24292f; font-size:14.5px; line-height:1.8;">Agent 如何根据硬件能力、算子复杂度、性能目标，自动选择 DSL 或原生 Kernel？</div>
       <div style="margin-top:10px;">
         <span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">多级抽象</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">Agent 自主生成</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">DSL / 原生 Kernel</span>
@@ -108,7 +108,7 @@
   <div style="display:flex; gap:12px; flex-wrap:wrap;">
     <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q3</span>
     <div style="flex:1; min-width:260px;">
-      <div style="font-weight:700; font-size:16px; color:#1f2328;">模型、Kernel、编译器联合优化</div>
+      <div style="display:flex; align-items:center; gap:8px; margin:2px 0 0;"><span style="display:inline-block; flex:0 0 auto; width:4px; height:18px; border-radius:2px; background:#0969da;"></span><span style="font-weight:800; font-size:17px; color:#1f2328; line-height:1.5;">模型、Kernel、编译器联合优化</span></div>
       <div style="margin-top:8px; color:#24292f; font-size:14.5px; line-height:1.8;">如何避免模型结构、编译参数、Kernel 实现分别独立优化，导致全局性能并非最优？</div>
       <div style="margin-top:10px;">
         <span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">联合优化</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">模型-算子-编译器</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">全局最优</span>
@@ -121,7 +121,7 @@
   <div style="display:flex; gap:12px; flex-wrap:wrap;">
     <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q4</span>
     <div style="flex:1; min-width:260px;">
-      <div style="font-weight:700; font-size:16px; color:#1f2328;">RSI 改进的可验证性</div>
+      <div style="display:flex; align-items:center; gap:8px; margin:2px 0 0;"><span style="display:inline-block; flex:0 0 auto; width:4px; height:18px; border-radius:2px; background:#0969da;"></span><span style="font-weight:800; font-size:17px; color:#1f2328; line-height:1.5;">RSI 改进的可验证性</span></div>
       <div style="margin-top:8px; color:#24292f; font-size:14.5px; line-height:1.8;">如何证明 Agent 确实提高了自身优化能力，而不仅仅是记住某个模型、Shape 和 GPU 的特殊参数？</div>
       <div style="margin-top:10px;">
         <span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">RSI</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">可验证性</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">泛化 vs 记忆</span>
@@ -143,7 +143,7 @@
   <div style="display:flex; gap:12px; flex-wrap:wrap;">
     <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q5</span>
     <div style="flex:1; min-width:260px;">
-      <div style="font-weight:700; font-size:16px; color:#1f2328;">统一适配层如何承接新模型结构的异构计算模式</div>
+      <div style="display:flex; align-items:center; gap:8px; margin:2px 0 0;"><span style="display:inline-block; flex:0 0 auto; width:4px; height:18px; border-radius:2px; background:#0969da;"></span><span style="font-weight:800; font-size:17px; color:#1f2328; line-height:1.5;">统一适配层如何承接新模型结构的异构计算模式</span></div>
       <div style="margin-top:8px; color:#57606a; font-size:13.5px; line-height:1.7;">vLLM v0.35.0 于 12 月 8 日发布，新增或增强了 Kimi K3.1 Pro、腾讯 HY4、Inkling 2、Nemotron Shortcut、Nemotron Diffusion 等模型支持，同时扩展了推测解码和异构 GPU 适配。</div>
       <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">这说明统一模型适配层不能只围绕标准 Transformer 构建，还需要支持：</div>
       <table style="border-collapse:collapse; width:100%; margin:8px 0 4px; font-size:13.5px;">
@@ -161,7 +161,7 @@
   <div style="display:flex; gap:12px; flex-wrap:wrap;">
     <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q6</span>
     <div style="flex:1; min-width:260px;">
-      <div style="font-weight:700; font-size:16px; color:#1f2328;">FuseFlow：通用 Mega Kernel 计算通信融合</div>
+      <div style="display:flex; align-items:center; gap:8px; margin:2px 0 0;"><span style="display:inline-block; flex:0 0 auto; width:4px; height:18px; border-radius:2px; background:#0969da;"></span><span style="font-weight:800; font-size:17px; color:#1f2328; line-height:1.5;">FuseFlow：通用 Mega Kernel 计算通信融合</span></div>
       <div style="color:#57606a; font-size:12.5px; margin-top:2px;">FuseFlow: Mega Kernel system for General and Efficient Computation and Communication Overlapping</div>
       <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">核心研究方向是将计算和通信纳入更统一的 Mega Kernel 执行机制。</div>
       <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">对于国产 GPU，尤其值得研究：</div>
@@ -197,7 +197,7 @@
   <div style="display:flex; gap:12px; flex-wrap:wrap;">
     <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q7</span>
     <div style="flex:1; min-width:260px;">
-      <div style="font-weight:700; font-size:16px; color:#1f2328;">KVCC：KV Cache 优化编译</div>
+      <div style="display:flex; align-items:center; gap:8px; margin:2px 0 0;"><span style="display:inline-block; flex:0 0 auto; width:4px; height:18px; border-radius:2px; background:#0969da;"></span><span style="font-weight:800; font-size:17px; color:#1f2328; line-height:1.5;">KVCC：KV Cache 优化编译</span></div>
       <div style="color:#57606a; font-size:12.5px; margin-top:2px;">KVCC: Compiling KV Cache Optimizations into Production Inference Engines</div>
       <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">这项研究的标题揭示了一个非常有价值的方向：将 KV Cache 优化从手工修改推理引擎，转变为编译驱动的优化过程。</div>
       <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">对于推理 RSI 而言，潜在价值在于 Agent 不必为每一种缓存策略重新修改整个推理引擎，而可以生成受约束的优化表达，再通过编译器转化为具体执行逻辑。</div>
@@ -212,7 +212,7 @@
   <div style="display:flex; gap:12px; flex-wrap:wrap;">
     <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q8</span>
     <div style="flex:1; min-width:260px;">
-      <div style="font-weight:700; font-size:16px; color:#1f2328;">BraidKV：带宽需求感知的 KV Cache 放置</div>
+      <div style="display:flex; align-items:center; gap:8px; margin:2px 0 0;"><span style="display:inline-block; flex:0 0 auto; width:4px; height:18px; border-radius:2px; background:#0969da;"></span><span style="font-weight:800; font-size:17px; color:#1f2328; line-height:1.5;">BraidKV：带宽需求感知的 KV Cache 放置</span></div>
       <div style="color:#57606a; font-size:12.5px; margin-top:2px;">BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving</div>
       <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">智能体工作负载具有长上下文、多轮调用、前缀共享和突发访问等特点。</div>
       <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">建议重点研究 KV Cache 的访问热度、带宽需求和存储层次之间的联合优化，而不仅是缓存容量管理。</div>
@@ -227,7 +227,7 @@
   <div style="display:flex; gap:12px; flex-wrap:wrap;">
     <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q9</span>
     <div style="flex:1; min-width:260px;">
-      <div style="font-weight:700; font-size:16px; color:#1f2328;">Dual-Column Tensor Parallelism</div>
+      <div style="display:flex; align-items:center; gap:8px; margin:2px 0 0;"><span style="display:inline-block; flex:0 0 auto; width:4px; height:18px; border-radius:2px; background:#0969da;"></span><span style="font-weight:800; font-size:17px; color:#1f2328; line-height:1.5;">Dual-Column Tensor Parallelism</span></div>
       <div style="color:#57606a; font-size:12.5px; margin-top:2px;">MoE 推理的张量并行方式重新设计（Dual-Column Tensor Parallelism for MoE Inference）</div>
       <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">值得关注 MoE 模型张量并行方式的重新设计，特别是不同 GPU 通信带宽与矩阵计算能力下的并行策略选择。</div>
       <div style="margin-top:10px;">
@@ -241,7 +241,7 @@
   <div style="display:flex; gap:12px; flex-wrap:wrap;">
     <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q10</span>
     <div style="flex:1; min-width:260px;">
-      <div style="font-weight:700; font-size:16px; color:#1f2328;">Unison：SLO 驱动的带宽调度</div>
+      <div style="display:flex; align-items:center; gap:8px; margin:2px 0 0;"><span style="display:inline-block; flex:0 0 auto; width:4px; height:18px; border-radius:2px; background:#0969da;"></span><span style="font-weight:800; font-size:17px; color:#1f2328; line-height:1.5;">Unison：SLO 驱动的带宽调度</span></div>
       <div style="color:#57606a; font-size:12.5px; margin-top:2px;">Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving</div>
       <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.8;">值得结合算力调度平台研究：如何将推理请求的延迟目标与带宽资源调度建立直接联系。</div>
       <div style="margin-top:10px;">
@@ -264,7 +264,7 @@
   <div style="display:flex; gap:12px; flex-wrap:wrap;">
     <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">Q11</span>
     <div style="flex:1; min-width:260px;">
-      <div style="font-weight:700; font-size:16px; color:#1f2328;">RSI 实验资源调度算法</div>
+      <div style="display:flex; align-items:center; gap:8px; margin:2px 0 0;"><span style="display:inline-block; flex:0 0 auto; width:4px; height:18px; border-radius:2px; background:#0969da;"></span><span style="font-weight:800; font-size:17px; color:#1f2328; line-height:1.5;">RSI 实验资源调度算法</span></div>
       <div style="color:#57606a; font-size:12.5px; margin-top:2px;">建议开展的原创研究（可与现有算力管理平台产品直接结合）</div>
 <div style="margin:16px 0 6px; color:#0969da; font-weight:700; font-size:13.5px; letter-spacing:0.5px;">◆ 1. 科学问题</div>
       <div style="margin-top:8px; color:#24292f; font-size:14px; line-height:1.9;">在异构 GPU 集群中，如何联合优化 <b>Agent 探索、候选方案验证、GPU 驻留状态复用和优化知识迁移</b>，使有限算力资源产生最大的有效研发收益？</div>
@@ -340,7 +340,7 @@
   <div style="display:flex; gap:12px; flex-wrap:wrap;">
     <span style="flex:0 0 auto; width:34px; height:34px; line-height:34px; text-align:center; border-radius:50%; background:#ddf4ff; color:#0969da; font-weight:700; font-size:14px;">QN</span>
     <div style="flex:1; min-width:260px;">
-      <div style="font-weight:700; font-size:16px; color:#1f2328;">问题标题</div>
+      <div style="display:flex; align-items:center; gap:8px; margin:2px 0 0;"><span style="display:inline-block; flex:0 0 auto; width:4px; height:18px; border-radius:2px; background:#0969da;"></span><span style="font-weight:800; font-size:17px; color:#1f2328; line-height:1.5;">问题标题</span></div>
       <div style="margin-top:8px; color:#24292f; font-size:14.5px; line-height:1.8;">问题陈述……</div>
       <div style="margin-top:10px;">
         <span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">标签1</span><span style="display:inline-block; background:#f6f8fa; border:1px solid #d8dee4; color:#57606a; font-size:12px; padding:2px 10px; border-radius:12px; margin:2px 6px 2px 0;">标签2</span>
