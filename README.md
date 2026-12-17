@@ -13,7 +13,7 @@
 <div style="border:1px solid #d0d7de; border-radius:12px; background:#f6f8fa; padding:14px 18px; margin:14px 0;">
   <div style="font-weight:700; color:#1f2328; font-size:14.5px;">📑 目录</div>
   <div style="color:#57606a; font-size:12.5px; margin-top:2px;">点击任意条目，跳转到对应卡片 ↓</div>
-<a href="#card-01" style="text-decoration:none; display:block;">
+<a href="#user-content-card-01" style="text-decoration:none; display:block;">
     <div style="border:1px solid #d8dee4; border-left:4px solid #0969da; background:#ffffff; border-radius:8px; padding:9px 14px; margin:8px 0;">
       <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
         <span style="font-weight:700; color:#0969da; font-size:14px; white-space:nowrap;">卡片 #01</span>
@@ -25,7 +25,7 @@
       <div style="color:#57606a; font-size:12.5px; margin-top:3px;">主线问题：Kernel 优化可迁移性 / 多级抽象自主生成 / 模型-算子-编译器联合优化 / RSI 可验证性</div>
     </div>
   </a>
-<a href="#card-02" style="text-decoration:none; display:block;">
+<a href="#user-content-card-02" style="text-decoration:none; display:block;">
     <div style="border:1px solid #d8dee4; border-left:4px solid #0969da; background:#ffffff; border-radius:8px; padding:9px 14px; margin:8px 0;">
       <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
         <span style="font-weight:700; color:#0969da; font-size:14px; white-space:nowrap;">卡片 #02</span>
@@ -37,7 +37,7 @@
       <div style="color:#57606a; font-size:12.5px; margin-top:3px;">新结构适配（超越标准 Transformer）+ 五项前沿方向：FuseFlow / KVCC / BraidKV / Dual-Column TP / Unison</div>
     </div>
   </a>
-<a href="#card-03" style="text-decoration:none; display:block;">
+<a href="#user-content-card-03" style="text-decoration:none; display:block;">
     <div style="border:1px solid #d8dee4; border-left:4px solid #0969da; background:#ffffff; border-radius:8px; padding:9px 14px; margin:8px 0;">
       <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
         <span style="font-weight:700; color:#0969da; font-size:14px; white-space:nowrap;">卡片 #03</span>
