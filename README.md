@@ -10,11 +10,46 @@
 
 ## 卡片索引
 
-| 卡片 | 日期 | 星期 | 问题 | 数量 |
-|------|-----------|------|-----------|------|
-| #01 | 2026-12-15 | 周二 | Q1 — Q4 | 4 |
-| #02 | 2026-12-16 | 周三 | Q5 — Q10（新结构适配 + 5 项前沿研究方向） | 6 |
-| #03 | 2026-12-17 | 周四 | Q11（RSI 实验资源调度算法） | 1 |
+<div style="border:1px solid #d0d7de; border-radius:12px; background:#f6f8fa; padding:14px 18px; margin:14px 0;">
+  <div style="font-weight:700; color:#1f2328; font-size:14.5px;">📑 目录</div>
+  <div style="color:#57606a; font-size:12.5px; margin-top:2px;">点击任意条目，跳转到对应卡片 ↓</div>
+<a href="#card-01" style="text-decoration:none; display:block;">
+    <div style="border:1px solid #d8dee4; border-left:4px solid #0969da; background:#ffffff; border-radius:8px; padding:9px 14px; margin:8px 0;">
+      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+        <span style="font-weight:700; color:#0969da; font-size:14px; white-space:nowrap;">卡片 #01</span>
+        <span style="color:#57606a; font-size:12.5px; white-space:nowrap;">2026-12-15 · 周二</span>
+        <span style="flex:1;"></span>
+        <span style="color:#1f2328; font-size:13px; font-weight:600;">Q1 — Q4 · 4 问</span>
+        <span style="color:#0969da; font-size:14px; font-weight:700;">→</span>
+      </div>
+      <div style="color:#57606a; font-size:12.5px; margin-top:3px;">主线问题：Kernel 优化可迁移性 / 多级抽象自主生成 / 模型-算子-编译器联合优化 / RSI 可验证性</div>
+    </div>
+  </a>
+<a href="#card-02" style="text-decoration:none; display:block;">
+    <div style="border:1px solid #d8dee4; border-left:4px solid #0969da; background:#ffffff; border-radius:8px; padding:9px 14px; margin:8px 0;">
+      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+        <span style="font-weight:700; color:#0969da; font-size:14px; white-space:nowrap;">卡片 #02</span>
+        <span style="color:#57606a; font-size:12.5px; white-space:nowrap;">2026-12-16 · 周三</span>
+        <span style="flex:1;"></span>
+        <span style="color:#1f2328; font-size:13px; font-weight:600;">Q5 — Q10 · 6 问</span>
+        <span style="color:#0969da; font-size:14px; font-weight:700;">→</span>
+      </div>
+      <div style="color:#57606a; font-size:12.5px; margin-top:3px;">新结构适配（超越标准 Transformer）+ 五项前沿方向：FuseFlow / KVCC / BraidKV / Dual-Column TP / Unison</div>
+    </div>
+  </a>
+<a href="#card-03" style="text-decoration:none; display:block;">
+    <div style="border:1px solid #d8dee4; border-left:4px solid #0969da; background:#ffffff; border-radius:8px; padding:9px 14px; margin:8px 0;">
+      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+        <span style="font-weight:700; color:#0969da; font-size:14px; white-space:nowrap;">卡片 #03</span>
+        <span style="color:#57606a; font-size:12.5px; white-space:nowrap;">2026-12-17 · 周四</span>
+        <span style="flex:1;"></span>
+        <span style="color:#1f2328; font-size:13px; font-weight:600;">Q11 · 1 问</span>
+        <span style="color:#0969da; font-size:14px; font-weight:700;">→</span>
+      </div>
+      <div style="color:#57606a; font-size:12.5px; margin-top:3px;">RSI 实验资源调度算法（原创研究设计，含目标函数 / 算法选型 / 评价指标）</div>
+    </div>
+  </a>
+</div>
 
 ## 全景
 
@@ -36,7 +71,7 @@
 
 ## 科学问题卡片
 
-<div style="border:1px solid #d0d7de; border-left:5px solid #0969da; border-radius:12px; background:#f6f8fa; padding:18px 20px 20px; margin:22px 0;">
+<div id="card-01" style="border:1px solid #d0d7de; border-left:5px solid #0969da; border-radius:12px; background:#f6f8fa; padding:18px 20px 20px; margin:22px 0;">
 
 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:0 0 12px;">
   <span style="display:inline-block; background:#0969da; color:#ffffff; font-weight:700; font-size:14px; padding:4px 14px; border-radius:20px;">2026-12-15 · 周二</span>
@@ -97,7 +132,7 @@
 
 </div>
 
-<div style="border:1px solid #d0d7de; border-left:5px solid #0969da; border-radius:12px; background:#f6f8fa; padding:18px 20px 20px; margin:22px 0;">
+<div id="card-02" style="border:1px solid #d0d7de; border-left:5px solid #0969da; border-radius:12px; background:#f6f8fa; padding:18px 20px 20px; margin:22px 0;">
 
 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:0 0 12px;">
   <span style="display:inline-block; background:#0969da; color:#ffffff; font-weight:700; font-size:14px; padding:4px 14px; border-radius:20px;">2026-12-16 · 周三</span>
@@ -218,7 +253,7 @@
 
 </div>
 
-<div style="border:1px solid #d0d7de; border-left:5px solid #0969da; border-radius:12px; background:#f6f8fa; padding:18px 20px 20px; margin:22px 0;">
+<div id="card-03" style="border:1px solid #d0d7de; border-left:5px solid #0969da; border-radius:12px; background:#f6f8fa; padding:18px 20px 20px; margin:22px 0;">
 
 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:0 0 12px;">
   <span style="display:inline-block; background:#0969da; color:#ffffff; font-weight:700; font-size:14px; padding:4px 14px; border-radius:20px;">2026-12-17 · 周四</span>
@@ -293,7 +328,7 @@
 5. 追加模板：复制下方代码块内容到卡片区末尾，替换日期与内容即可，样式自动与已有卡片一致。
 
 ```html
-<!-- 新卡片模板：将整块复制到「科学问题卡片」区末尾，替换日期 / 卡片号 / 问题内容 -->
+<!-- 新卡片模板：将整块复制到「科学问题卡片」区末尾，替换日期 / 卡片号 / 问题内容；并给最外层 div 加 id="card-NN"（NN=下一个卡片编号）以支持目录跳转 -->
 <div style="border:1px solid #d0d7de; border-left:5px solid #0969da; border-radius:12px; background:#f6f8fa; padding:18px 20px 20px; margin:22px 0;">
 
 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:0 0 12px;">
