@@ -17,6 +17,7 @@
 - **卡片 #03** · 2026-12-17 · Q11 — Q16 · 6 问 —— [跳转](#user-content-card-03)
 - **卡片 #04** · 2026-12-18 · Q17 · 1 问 —— [跳转](#user-content-card-04)
 - **卡片 #05** · 2026-12-22 · Q18 · 1 问 —— [跳转](#user-content-card-05)
+- **卡片 #06** · 2026-12-25 · Q19 · 1 问 —— [跳转](#user-content-card-06)
 
 ---
 
@@ -42,6 +43,7 @@
 | Q16 | 异构 GPU 优化算法自主选择（任务画像 × 算法映射） | 搜索侧 · 算法自适应选择 |
 | Q17 | 推理系统自主合成与跨层递归进化（原创科研方向） | 引擎侧 · 推理系统合成 |
 | Q18 | 跨 GPU 研发经验迁移的数据效率（核心科学问题） | 迁移侧 · 零/少数据迁移 |
+| Q19 | 多版本 Kernel 与动态执行选择机制（国产 GPU 专项） | 运行时侧 · 多变体调度 |
 
 ---
 
@@ -465,6 +467,64 @@
 >
 > 标签：`跨 GPU 迁移` · `数据效率` · `核心科学问题`
 
+<a id="card-06"></a>
+
+### 📆 2026-12-25 · 卡片 #06 · 周五
+
+> **Q19 · 国产 GPU 专项：多版本 Kernel 与动态执行选择机制**
+>
+> 目前国产 GPU 模型适配通常采用如下方式：针对一个模型完成一套算子适配，然后进行性能调优，最终形成一个可部署版本。但这一方式存在明显局限——例如 Attention 在短序列、小 Batch 场景下可能受 Kernel 启动开销限制，而在长序列、大 Batch 场景下可能受访存带宽、片上存储容量或矩阵计算吞吐限制：**一个固定 Kernel 很难在全部场景中保持最优**。
+>
+> 建议研究 **Multi-Variant Kernel Registry（多变体 Kernel 注册与选择机制）**。
+>
+> **◆ Kernel 资产需要包含适用条件**
+>
+> > ```
+> > kernel_family:
+  semantic_id: attention.decode
+  hardware_backend: maca
+
+  variants:
+    - id: low_batch_latency
+      optimization: launch_overhead
+
+    - id: long_context_bandwidth
+      optimization: memory_traffic
+
+    - id: high_batch_throughput
+      optimization: compute_utilization
+
+  dispatch:
+    inputs:
+      - batch_size
+      - context_length
+      - dtype
+      - kv_layout
+      - hardware_profile
+
+  verification:
+    numerical_contract: required
+    fallback: reference_kernel
+> > ```
+>
+> *以上是建议的接口设计，并非沐曦官方 API 或已有实现。*
+>
+> **◆ 多变体 Kernel 选择原理**
+>
+> 动态 Kernel 选择演示参数范围：Batch Size 1–128；上下文长度 1024–131072 Tokens。*所有性能数据均为演示公式生成，不代表任何国产 GPU 实测性能。*
+>
+> **◆ Kernel RSI 需要同步进化三个对象**
+>
+> | 进化对象 | 进化内容 |
+> |---|---|
+> | Kernel 实现 | 生成更快、更稳定的原生代码 |
+> | Kernel 选择策略 | 学习不同实现的最优适用条件 |
+> | Kernel 生成策略 | 学习如何更高效地发现新变体 |
+>
+> 这使 Kernel RSI 从单一代码优化问题，扩展为**计算实现与执行决策联合进化**问题。
+>
+> 标签：`多变体 Kernel` · `动态选择` · `适用条件`
+
 ---
 
 ## 维护约定（不断追加）
@@ -490,5 +550,5 @@
 
 ## 状态
 
-- 最近追加：2026-12-22（卡片 #05 · 1 个问题）
-- 累计问题：Q1 — Q18（共 18 问）
+- 最近追加：2026-12-25（卡片 #06 · 1 个问题）
+- 累计问题：Q1 — Q19（共 19 问）
